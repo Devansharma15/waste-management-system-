@@ -1,0 +1,202 @@
+id,name,description,cost,collectionInfo
+1,Eco-Friendly Water Bottle,Stainless steel reusable water bottle,500,Available at all collection centers
+2,Green T-Shirt,Organic cotton eco-friendly t-shirt,800,Collect from main office
+3,Plant Sapling,Get a free plant sapling for your home,300,Available at garden centers
+4,Reusable Shopping Bag,Canvas shopping bag with logo,200,Available at all collection centers
+5,Eco Notebook,Recycled paper notebook set,400,Collect from main office
+6,Solar Power Bank,Portable solar charger,1500,Available at electronics stores
+7,Compost Bin,Home composting kit,1200,Collect from garden centers
+8,Bamboo Cutlery Set,Eco-friendly bamboo utensils,600,Available at all collection centers
+9,LED Light Bulbs,Energy efficient LED bulbs pack,350,Collect from main office
+10,Recycling Bin,Home recycling bin with compartments,900,Available at all collection centers
+11,Organic Seeds Pack,Variety of organic vegetable seeds,250,Collect from garden centers
+12,Eco-Friendly Detergent,Biodegradable laundry detergent,450,Available at all collection centers
+13,Cloth Napkins Set,Reusable cloth napkins,300,Collect from main office
+14,Solar Garden Lights,Decorative solar powered lights,700,Available at garden centers
+15,Water Filter Pitcher,Home water filtration system,1100,Collect from main office
+16,Eco-Friendly Soap,Natural handmade soap bars,200,Available at all collection centers
+17,Reusable Straws Set,Stainless steel straws with cleaner,350,Collect from main office
+18,Compostable Plates,Biodegradable party plates,400,Available at all collection centers
+19,Herb Garden Kit,Indoor herb growing kit,550,Collect from garden centers
+20,Eco-Friendly Shampoo,Natural shampoo and conditioner,500,Available at all collection centers
+21,Reusable Coffee Cup,Insulated travel coffee cup,450,Collect from main office
+22,LED Desk Lamp,Energy efficient desk lamp,600,Available at electronics stores
+23,Organic Fertilizer,Natural plant fertilizer,300,Collect from garden centers
+24,Cloth Diapers,Reusable cloth diapers set,1800,Available at all collection centers
+25,Solar Phone Charger,Portable solar phone charger,800,Collect from main office
+26,Eco-Friendly Toothbrush,Bamboo toothbrush set,250,Available at all collection centers
+27,Reusable Food Wraps,Beeswax food wraps,500,Collect from main office
+28,Compost Thermometer,Composting temperature gauge,350,Available at garden centers
+29,Water Saving Showerhead,Low flow showerhead,700,Collect from main office
+30,Organic Tea Set,Assorted organic tea collection,400,Available at all collection centers
+31,Eco-Friendly Cleaning Kit,Natural cleaning supplies,550,Collect from main office
+32,Reusable Produce Bags,Mesh produce bags set,200,Available at all collection centers
+33,Solar Panel Kit,Small solar panel for charging,2000,Collect from electronics stores
+34,Organic Cotton Towels,Bath towel set,800,Available at all collection centers
+35,Compost Starter,Composting accelerator,300,Collect from garden centers
+36,Eco-Friendly Deodorant,Natural deodorant sticks,400,Available at all collection centers
+37,Reusable Sandwich Bags,Silicone sandwich bags,450,Collect from main office
+38,LED String Lights,Decorative LED string lights,500,Available at electronics stores
+39,Organic Seeds Mix,Wildflower seed mix,250,Collect from garden centers
+40,Eco-Friendly Laundry Balls,Wool dryer balls set,350,Available at all collection centers
+41,Reusable Water Filter,Portable water filter bottle,600,Collect from main office
+42,Solar Lantern,Portable solar lantern,550,Available at electronics stores
+43,Organic Soap Bars,Handmade soap collection,300,Collect from main office
+44,Cloth Shopping Bags,Canvas shopping bags pack,250,Available at all collection centers
+45,Compost Bin Accessories,Composting tools set,400,Collect from garden centers
+46,Eco-Friendly Dish Soap,Natural dish soap,200,Available at all collection centers
+47,Reusable Food Containers,Glass storage containers,700,Collect from main office
+48,LED Candle Set,LED flameless candles,350,Available at electronics stores
+49,Organic Garden Soil,Premium organic soil bag,450,Collect from garden centers
+50,Eco-Friendly Shampoo Bar,Solid shampoo bar,300,Available at all collection centers
+51,Reusable Coffee Filters,Stainless steel coffee filter,250,Collect from main office
+52,Solar Watch,Solar powered wristwatch,1200,Available at electronics stores
+53,Organic Face Mask,Natural face mask kit,400,Collect from main office
+54,Cloth Handkerchiefs,Reusable handkerchief set,200,Available at all collection centers
+55,Compost Pail,Kitchen compost collection pail,350,Collect from garden centers
+56,Eco-Friendly Body Wash,Natural body wash,300,Available at all collection centers
+57,Reusable Ice Packs,Gel ice packs set,400,Collect from main office
+58,LED Night Light,Energy efficient night light,250,Available at electronics stores
+59,Organic Fertilizer Tea,Compost tea brewing kit,500,Collect from garden centers
+60,Eco-Friendly Lotion,Natural body lotion,350,Available at all collection centers
+61,Reusable Paper Towels,Cloth paper towel alternative,450,Collect from main office
+62,Solar Calculator,Solar powered calculator,200,Available at electronics stores
+63,Organic Lip Balm,Natural lip balm set,250,Collect from main office
+64,Cloth Diaper Covers,Waterproof diaper covers,600,Available at all collection centers
+65,Compost Aerator,Compost turning tool,300,Collect from garden centers
+66,Eco-Friendly Conditioner,Natural hair conditioner,400,Available at all collection centers
+67,Reusable Snack Bags,Silicone snack bags,350,Collect from main office
+68,LED Flashlight,Rechargeable LED flashlight,400,Available at electronics stores
+69,Organic Seed Starter,Seed starting kit,300,Collect from garden centers
+70,Eco-Friendly Face Wash,Natural face cleanser,350,Available at all collection centers
+71,Reusable Sponges,Natural cleaning sponges,250,Collect from main office
+72,Solar Radio,Solar powered radio,800,Available at electronics stores
+73,Organic Body Scrub,Natural exfoliating scrub,400,Collect from main office
+74,Cloth Napkin Rings,Decorative napkin rings,200,Available at all collection centers
+75,Compost Sifter,Compost screening tool,350,Collect from garden centers
+76,Eco-Friendly Mouthwash,Natural mouthwash,300,Available at all collection centers
+77,Reusable Baking Mats,Silicone baking mats,450,Collect from main office
+78,LED Reading Light,Clip-on LED reading light,350,Available at electronics stores
+79,Organic Potting Mix,Premium potting soil,400,Collect from garden centers
+80,Eco-Friendly Sunscreen,Natural sunscreen,500,Available at all collection centers
+81,Reusable Produce Bags,Large mesh bags,300,Collect from main office
+82,Solar Phone Case,Solar charging phone case,1000,Available at electronics stores
+83,Organic Face Toner,Natural facial toner,350,Collect from main office
+84,Cloth Table Runners,Eco-friendly table linens,400,Available at all collection centers
+85,Compost Thermometer,Digital compost thermometer,450,Collect from garden centers
+86,Eco-Friendly Hand Soap,Natural hand soap,250,Available at all collection centers
+87,Reusable Food Covers,Silicone food covers,350,Collect from main office
+88,LED Strip Lights,Decorative LED strips,500,Available at electronics stores
+89,Organic Plant Food,Liquid plant fertilizer,300,Collect from garden centers
+90,Eco-Friendly Perfume,Natural essential oil blend,600,Available at all collection centers
+91,Reusable Cotton Rounds,Cloth makeup remover pads,250,Collect from main office
+92,Solar Backpack,Solar panel backpack,1500,Available at electronics stores
+93,Organic Face Oil,Natural face oil blend,450,Collect from main office
+94,Cloth Placemats,Reusable placemat set,300,Available at all collection centers
+95,Compost Activator,Composting accelerator powder,350,Collect from garden centers
+96,Eco-Friendly Body Oil,Natural body oil,400,Available at all collection centers
+97,Reusable Food Storage,Stainless steel containers,600,Collect from main office
+98,LED Desk Organizer,LED light desk organizer,550,Available at electronics stores
+99,Organic Seed Mix,Herb seed collection,300,Collect from garden centers
+100,Eco-Friendly Perfume Oil,Natural perfume oils,500,Available at all collection centers
+101,Reusable Makeup Remover,Cloth makeup remover,250,Collect from main office
+102,Solar Keychain Light,Solar powered keychain,200,Available at electronics stores
+103,Organic Face Serum,Natural face serum,500,Collect from main office
+104,Cloth Coasters,Reusable coasters set,200,Available at all collection centers
+105,Compost Bin Lid,Replacement compost lid,300,Collect from garden centers
+106,Eco-Friendly Body Butter,Natural body butter,450,Available at all collection centers
+107,Reusable Food Wraps,Extra large wraps,550,Collect from main office
+108,LED Ceiling Light,Energy efficient ceiling light,700,Available at electronics stores
+109,Organic Garden Tools,Hand tool set,600,Collect from garden centers
+110,Eco-Friendly Hair Mask,Natural hair treatment,400,Available at all collection centers
+111,Reusable Spice Jars,Glass spice containers,350,Collect from main office
+112,Solar Phone Stand,Solar charging stand,800,Available at electronics stores
+113,Organic Face Mask,Sheet mask collection,300,Collect from main office
+114,Cloth Apron,Eco-friendly kitchen apron,250,Available at all collection centers
+115,Compost Tea Maker,Compost tea brewing system,500,Collect from garden centers
+116,Eco-Friendly Body Scrub,Exfoliating body scrub,350,Available at all collection centers
+117,Reusable Food Bags,Extra large storage bags,450,Collect from main office
+118,LED Wall Light,Decorative wall sconce,550,Available at electronics stores
+119,Organic Plant Markers,Garden labeling kit,200,Collect from garden centers
+120,Eco-Friendly Hand Cream,Natural hand cream,300,Available at all collection centers
+121,Reusable Food Covers,Large silicone covers,400,Collect from main office
+122,Solar Garden Decor,Solar garden ornaments,600,Available at garden centers
+123,Organic Face Cleanser,Natural cleanser,350,Collect from main office
+124,Cloth Kitchen Towels,Reusable kitchen towels,300,Available at all collection centers
+125,Compost Bin Wheels,Mobility kit for compost bin,400,Collect from garden centers
+126,Eco-Friendly Body Wash,Refillable body wash,350,Available at all collection centers
+127,Reusable Food Wraps,Small wraps set,400,Collect from main office
+128,LED Table Lamp,Modern LED table lamp,600,Available at electronics stores
+129,Organic Seed Packets,Variety seed collection,250,Collect from garden centers
+130,Eco-Friendly Shampoo,Refillable shampoo,400,Available at all collection centers
+131,Reusable Food Containers,Small containers set,350,Collect from main office
+132,Solar Path Lights,Solar pathway lighting,700,Available at garden centers
+133,Organic Face Moisturizer,Natural moisturizer,450,Collect from main office
+134,Cloth Dish Towels,Reusable dish towels,250,Available at all collection centers
+135,Compost Bin Tool,Compost mixing tool,300,Collect from garden centers
+136,Eco-Friendly Conditioner,Refillable conditioner,400,Available at all collection centers
+137,Reusable Food Bags,Medium storage bags,350,Collect from main office
+138,LED Pendant Light,Modern pendant light,800,Available at electronics stores
+139,Organic Plant Food,Slow release fertilizer,400,Collect from garden centers
+140,Eco-Friendly Body Lotion,Refillable lotion,350,Available at all collection centers
+141,Reusable Food Wraps,Medium wraps set,450,Collect from main office
+142,Solar Spot Lights,Solar landscape lights,900,Available at garden centers
+143,Organic Face Toner,Refillable toner,300,Collect from main office
+144,Cloth Pot Holders,Reusable pot holders,250,Available at all collection centers
+145,Compost Bin Base,Elevated base for bin,350,Collect from garden centers
+146,Eco-Friendly Soap,Refillable soap dispenser,300,Available at all collection centers
+147,Reusable Food Covers,Medium covers set,400,Collect from main office
+148,LED Floor Lamp,Modern floor lamp,1000,Available at electronics stores
+149,Organic Seed Starter,Biodegradable starter pots,300,Collect from garden centers
+150,Eco-Friendly Hand Soap,Refillable hand soap,250,Available at all collection centers
+151,Reusable Food Storage,Large containers set,700,Collect from main office
+152,Solar Flood Lights,Solar security lights,1200,Available at electronics stores
+153,Organic Face Cleanser,Refillable cleanser,350,Collect from main office
+154,Cloth Oven Mitts,Reusable oven mitts,300,Available at all collection centers
+155,Compost Bin Insulation,Winter insulation kit,400,Collect from garden centers
+156,Eco-Friendly Body Oil,Refillable body oil,450,Available at all collection centers
+157,Reusable Food Bags,Large storage bags,500,Collect from main office
+158,LED Chandelier,Modern LED chandelier,1500,Available at electronics stores
+159,Organic Plant Food,Organic fertilizer spikes,350,Collect from garden centers
+160,Eco-Friendly Shampoo,Refillable shampoo bar,300,Available at all collection centers
+161,Reusable Food Wraps,Large wraps collection,550,Collect from main office
+162,Solar Motion Lights,Solar motion sensor lights,1000,Available at electronics stores
+163,Organic Face Serum,Refillable serum,500,Collect from main office
+164,Cloth Pot Holders,Extra large holders,350,Available at all collection centers
+165,Compost Bin Cover,Weatherproof cover,300,Collect from garden centers
+166,Eco-Friendly Conditioner,Refillable conditioner bar,350,Available at all collection centers
+167,Reusable Food Covers,Large covers collection,500,Collect from main office
+168,LED Track Lighting,Modern track light system,1200,Available at electronics stores
+169,Organic Seed Mix,Perennial flower seeds,300,Collect from garden centers
+170,Eco-Friendly Body Butter,Refillable butter,500,Available at all collection centers
+171,Reusable Food Storage,Extra large containers,800,Collect from main office
+172,Solar String Lights,Solar decorative lights,600,Available at garden centers
+173,Organic Face Oil,Refillable face oil,450,Collect from main office
+174,Cloth Kitchen Set,Complete kitchen set,600,Available at all collection centers
+175,Compost Bin Accessories,Complete accessory kit,500,Collect from garden centers
+176,Eco-Friendly Perfume,Refillable perfume,700,Available at all collection centers
+177,Reusable Food System,Complete storage system,1000,Collect from main office
+178,LED Lighting Kit,Complete LED kit,1500,Available at electronics stores
+179,Organic Garden Kit,Complete garden starter,800,Collect from garden centers
+180,Eco-Friendly Care Kit,Complete body care set,1200,Available at all collection centers
+181,Reusable Kitchen Set,Complete kitchen set,900,Collect from main office
+182,Solar Power System,Complete solar kit,2500,Available at electronics stores
+183,Organic Farm Kit,Complete organic kit,1500,Collect from garden centers
+184,Eco-Friendly Home Kit,Complete eco home set,2000,Available at all collection centers
+185,Reusable Life Kit,Complete reusable set,1800,Collect from main office
+186,Solar Home Kit,Complete solar home,3000,Available at electronics stores
+187,Organic Life Kit,Complete organic life,2500,Collect from garden centers
+188,Eco-Friendly Life,Complete eco lifestyle,3000,Available at all collection centers
+189,Reusable Everything,Complete reusable system,2500,Collect from main office
+190,Solar Everything,Complete solar system,4000,Available at electronics stores
+191,Organic Everything,Complete organic system,3500,Collect from garden centers
+192,Eco-Friendly Everything,Complete eco system,4000,Available at all collection centers
+193,Reusable Universe,Complete reusable universe,5000,Collect from main office
+194,Solar Universe,Complete solar universe,6000,Available at electronics stores
+195,Organic Universe,Complete organic universe,5500,Collect from garden centers
+196,Eco-Friendly Universe,Complete eco universe,6000,Available at all collection centers
+197,Reusable Galaxy,Complete reusable galaxy,8000,Collect from main office
+198,Solar Galaxy,Complete solar galaxy,10000,Available at electronics stores
+199,Organic Galaxy,Complete organic galaxy,9000,Collect from garden centers
+200,Eco-Friendly Galaxy,Complete eco galaxy,10000,Available at all collection centers
+
